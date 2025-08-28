@@ -62,4 +62,4 @@ Open http://localhost:5173
  in your browser 🚀
 
 
- Deployment Link: 
+ Deployment Link: https://notes-app-hamshaa.netlify.app/
